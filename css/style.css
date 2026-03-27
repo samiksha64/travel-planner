@@ -1,0 +1,588 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+:root
+{
+    --color1:#ff2f8b;
+    --color2:#9035f9;
+    --color3:#777777;
+}
+/* -------------------------------------------------------------------Mobile view------------------------------------------------------------*/
+
+
+/* --------------------------------------------navbar-------------------------------------------*/
+.header
+{
+    background: #000;
+}
+.navbar
+{
+    height: 80px;
+    width: 90%;
+}
+.unorder
+{
+   width: 60%;
+}
+.list
+{
+    list-style-type: none;
+    padding-top: 10px;
+}
+.unorder li a:first-child
+{
+    color: #ff2f8b;
+}
+a:hover 
+{
+    color: #ff2f8b;
+}
+.section1
+{
+    background-image: url(../images/background/home-banner.png);
+    height: 110vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.sectioncontent
+{
+    position: relative;
+    top: 180px;
+    line-height: 30px;
+}
+.sectioncontent h1
+{
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 45px;
+    font-size: 55px;
+}
+.offcanvas{
+    height: 50vh !important;
+}
+/* --------------------------------------------section 2-------------------------------------------*/
+.section2
+{
+    text-align: center;
+    margin-top: 60px;
+}
+.section2content p
+{
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: -webkit-linear-gradient(left, #ff2f8b, #9035f9);
+    background-clip: text;
+    color: transparent;
+}
+.section2content h1
+{
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+}
+.section2hr
+{
+    width: 25%;
+    margin: 0 auto;
+}
+.section2content2 h5
+{
+    font-size: 21px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.section2content2 p
+{
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--color3);
+}
+.section2content2 a
+{
+    text-decoration: none;
+    color: #000;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 600;
+}
+.section2content2 img
+{
+    background-color: #f7f9fd;
+    padding: 45px;
+    margin-top: 40px;
+}
+
+
+/* --------------------------------------------section 3-------------------------------------------*/
+.section3
+{
+    background-image: url(../images/background/cta-bg.png);
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 80px;
+}
+.section3content h3
+{
+    font-family:'Times New Roman', Times, serif;
+    color: #000;
+} 
+.section3content p
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+}
+.section3content button
+{
+    font-size: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 1px solid #000;
+    background-color: #000;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    height: 48px;
+    width: 170px;
+}
+
+/* --------------------------------------------section 4-------------------------------------------*/
+
+.section4content h1
+{
+    font-family: 'Times New Roman', Times, serif;
+}
+.section4content p
+{
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: -webkit-linear-gradient(left, #ff2f8b, #9035f9);
+    background-clip: text;
+    color: transparent;
+}
+.section4child1
+{
+    border: 1px solid #eeeeee;
+    position: relative;
+    transition: 0.3s ease;
+}
+.date-badge 
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background: -webkit-linear-gradient(left, #ff2f8b, #9035f9);
+    color: white;
+    padding: 10px 10px;
+    text-align: center;
+}
+.date-badge h5 
+{
+    margin: 0;
+    font-size: 30px;
+    line-height: 1;
+    font-family: 'Times New Roman', Times, serif;
+}
+.date-badge small 
+{
+    font-size: 12px;
+}
+
+.section4content3 h4
+{
+    font-size: 21px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.section4content3 p
+{
+    font-size: 14px;
+    color: #777777;
+    line-height: 1.6;
+    font-weight: lighter;
+}
+ .section4content3 a
+{
+    font-size: 12px;
+} 
+
+/* --------------------------------------------section 5-------------------------------------------*/
+
+.section5content h1
+{
+    font-family: 'Times New Roman', Times, serif;
+}
+.section5content p
+{
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: -webkit-linear-gradient(left, #ff2f8b, #9035f9);
+    background-clip: text;
+    color: transparent;
+} 
+.section6img
+{
+    border: 1px solid #eeeeee;
+}
+
+
+
+/* --------------------------------------------section 7-------------------------------------------*/
+.section7
+{
+    background-image: url(../images/background/cta-bg2.png);
+    height: 450px;
+    background-position: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 80px;
+}
+
+.section7content h3
+{
+    font-family:'Times New Roman', Times, serif;
+    color: #fff;
+} 
+.section7content p
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+.input1
+{
+    background: #c251da;
+    color: #ffffff;
+    line-height: 60px;
+}
+.input1::placeholder
+{
+    color: #fff;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+.subscribe
+{
+    padding: 0px 25px;
+    max-height: 40px;
+    line-height: 39px;
+    position: relative;
+    top: 10px;
+    left:-20px;
+    font-weight: 500;
+    font-size: 13px;
+    text-transform: uppercase;
+     border: 1px solid transparent;
+}
+
+.section8content
+{
+    position: relative;
+    bottom: 70px;
+}
+.section8img
+{
+    position: relative;
+    bottom: 40px;
+}
+.section8content2
+{
+    position: relative;
+    bottom: 100px;
+    width: 80%;
+}
+.section8imgaes
+{
+    position: relative;
+    bottom: 70px;
+}
+.section8imgaes img
+{
+    border: 1px solid transparent;
+    border-radius: 50%;
+}
+
+
+/* ---------------------------------------------Footer--------------------------------------------- */
+   
+    .footer
+    {
+        background-color: #04091e;
+    }
+    .footerdiv1 h6
+    {
+        font-size: 22px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .footerdiv1 p
+    {
+        color: #797979;
+    }
+    .footerdiv1 li 
+    {
+        list-style-type: none;
+    }
+    .footerdiv1 a
+    {
+        text-decoration: none;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 16px;
+        line-height: 1.9;
+        color: #797979;
+    }
+    .footerdiv3 h6
+    {
+        font-size: 22px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .footerdiv3 p
+    {
+        color: #797979;
+        font-size: 16px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .footerinput
+    {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    .footerdiv3 input
+    {
+        height: 40px;
+        /* width: 75% ; */
+        font-weight: 300;
+        border: 1px solid #333333;
+        background: none;
+        color: #797979;
+        font-size: 14px;
+        padding-left: 20px;
+        margin-top: 20px;
+    }
+    .footerdiv3 button
+    {
+        height: 40px;
+        background: -webkit-linear-gradient(left, #ff2f8b, #9035f9);
+        color: #fff;
+        padding: 7px 20px;
+        font-size: 15px;
+        text-transform: capitalize;
+        font-weight: 500;
+        border: 0;
+        margin-top: 20px;
+    }
+   
+    .footerdiv4 h6
+    {
+        font-size: 22px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .footercontent a
+    {
+        text-decoration: none;
+        color: #ff2f8b;
+    }
+   
+
+
+/* -------------------------------------------------------------------tablet view------------------------------------------------------------*/
+
+@media(min-width:768px)
+{
+    .sectioncontent
+    {
+        position: relative;
+        top: 200px;
+        line-height: 30px;
+    }
+    .sectioncontent h1
+    {
+        font-family: 'Times New Roman', Times, serif;
+        line-height: 45px;
+        font-size: 90px;
+    }
+    .section2hr
+    {
+        width: 15%;
+        margin: 0 auto;
+    }
+    /* --------------------------------------------section 3-------------------------------------------*/
+    .section3
+    {
+        background-image: url(../images/background/cta-bg.png);
+        height: 330px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+         margin-top: 80px;
+    }
+   
+    /* --------------------------------------------section 7-------------------------------------------*/
+    .section7
+    {
+        background-image: url(../images/background/cta-bg2.png);
+        height: 380px;
+        background-position: right;
+        background-size: cover;
+        background-repeat: no-repeat;
+        margin-top: 80px;
+    }
+
+    .section8content2
+    {
+        position: relative;
+        bottom: 100px;
+        width: 70%;
+    }
+    
+   
+}
+
+
+
+
+
+/* -------------------------------------------------------------------Desktop view------------------------------------------------------------*/
+
+@media(min-width:992px) 
+{
+    .header
+    {
+        background: transparent;
+        height: 80px;
+        align-items: center;
+        position: absolute;
+        z-index: 2;
+        width: 100%;
+    }
+      .navbar
+    {
+        width: 75%;
+        justify-content: space-evenly;
+    }
+    .sectioncontent
+    {
+        position: relative;
+        top: 230px;
+        line-height:70px;
+    }
+     /* --------------------------------------------section 2-------------------------------------------*/
+    .section2hr
+    {
+        width: 6%;
+        margin: 0 auto;
+    }
+    .sectioncontent h1
+    {
+        font-size: 120px;
+    }
+    
+    /* --------------------------------------------section 3-------------------------------------------*/
+    .section3
+    {
+        background-image: url(../images/background/cta-bg.png);
+        height: 420px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+        margin-top: 120px;
+    }
+    .section3image
+    {
+        position: relative;
+        bottom: 40px;
+    }
+    
+
+    /* --------------------------------------------section 7-------------------------------------------*/
+    .section7
+    {
+        background-image: url(../images/background/cta-bg2.png);
+        height: 460px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+        margin-top: 120px;
+    }
+   
+    .section8content2
+    {
+        position: relative;
+        bottom: 100px;
+        width: 45%;
+    }
+   
+}
+
+
+
+@media(min-width:1199px)
+{
+   
+     /* --------------------------------------------section 2-------------------------------------------*/
+    .section2content2:hover
+    {
+        box-shadow: 2px 10px 10px rgba(36, 36, 36, 0.5);
+        transform: scale(1.1);
+        transition-duration: 0.5s;
+    }
+    
+    /* --------------------------------------------section 3-------------------------------------------*/
+    .section3
+    {
+        background-image: url(../images/background/cta-bg.png);
+        height: 510px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+        margin-top: 120px;
+    }
+    .section3image
+    {
+        position: relative;
+        bottom: 65px;
+    }
+
+    /* --------------------------------------------section 4-------------------------------------------*/
+    
+    .section4child1:hover
+    {
+        box-shadow: 2px 10px 10px rgba(36, 36, 36, 0.5);
+        transform: scale(1.1);
+        transition-duration: 0.5s;
+    }
+  
+    /* --------------------------------------------section 7-------------------------------------------*/
+    .section7
+    {
+        background-image: url(../images/background/cta-bg2.png);
+        height: 660px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+        margin-top: 120px;
+    }
+    
+     .section8content2
+    {
+        position: relative;
+        bottom: 100px;
+        width: 35%;
+    }
+    
+
+}
+
+
+
